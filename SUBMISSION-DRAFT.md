@@ -1,8 +1,6 @@
 # TailBrief — Superteam Earn submission draft
 
-Prepared: 11 Dec 2026 (02:40 WIB). Status: DRAFT-READY — local deliverables complete;
-repo creation, push, and YouTube upload are the coordinator's steps (subagent cannot operate
-a browser; GitHub connector cannot create repos — 403).
+Prepared: 11 Dec 2026 (02:40 WIB). Status: READY FOR GO — repo LIVE https://github.com/elpablo61/tailbrief (commit 049c4814), video LIVE https://www.youtube.com/watch?v=S-s00xk6YFM (Unlisted, 2:46), screenshots live in demo/ (commit d3e6c78). Submit only on sayang's explicit GO.
 
 ## Listing
 
@@ -62,9 +60,9 @@ keys anywhere; nothing is ever signed. No wallet connection, no transactions, no
 TailBrief reads the chain; it never asks a user to connect or sign.
 
 ### Links
-- **Public GitHub repo:** TBD — repo not yet created (coordinator creates via laptop browser; GitHub connector cannot create repos — 403). Intended: https://github.com/elpablo61/tailbrief
+- **Public GitHub repo:** https://github.com/elpablo61/tailbrief — LIVE, verified 11 Dec ~02:38 WIB (HEAD commit 049c4814, 21 files).
 - **Live app / demo link:** the repo (dashboard runs locally at http://localhost:3000; no hosted deployment — link the repo, per listing rules)
-- **Demo video (≤ 3 min):** TBD — YouTube upload pending (coordinator). Local file verified: `demo/tailbrief-demo.mp4`, 165.9 s (2:46), 1280×720, h264 + AAC, 3.8 MB. The MP4 is NOT committed to the repo; the README links the YouTube video instead.
+- **Demo video (≤ 3 min):** https://www.youtube.com/watch?v=S-s00xk6YFM — 2:46, Unlisted, uploaded 11 Dec 2026 to Pablo Crypto (cryptopablo46@gmail.com). Verified live. The MP4 is NOT committed to the repo; the README links the YouTube video instead.
 - **Screenshots (2–4, in README):** ✅ DONE — demo/dashboard.png, demo/migration.png, demo/brief.png, demo/cli.png (1280×720, captured from the live server; cli.png is verbatim CLI output in a terminal-styled render, noted honestly in the README).
 
 ### Team X handle
@@ -74,9 +72,9 @@ TailBrief reads the chain; it never asks a user to connect or sign.
 
 | Requirement | Status |
 |---|---|
-| Live app/demo link (or repo link for agent/bot) | ⏳ TBD — repo not yet created (coordinator) |
-| Public GitHub repo | ⏳ TBD — repo not yet created (coordinator) |
-| Demo video ≤ 3 min (YouTube / Loom / X, public link) | ⏳ TBD — video file ready (165.9 s), upload pending (coordinator) |
+| Live app/demo link (or repo link for agent/bot) | ✅ DONE — https://github.com/elpablo61/tailbrief |
+| Public GitHub repo | ✅ DONE — https://github.com/elpablo61/tailbrief (commit 049c4814) |
+| Demo video ≤ 3 min (YouTube / Loom / X, public link) | ✅ DONE — https://www.youtube.com/watch?v=S-s00xk6YFM (2:46, Unlisted) |
 | README: setup steps | ✅ in README.md (Quick start) |
 | README: .env.example, no real keys | ✅ .env.example present; no .env file; no keys in code |
 | README: "How CoinGecko API is used" | ✅ in README.md |

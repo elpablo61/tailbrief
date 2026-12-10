@@ -17,7 +17,7 @@ a swap transaction.
 
 ## Demo
 
-Watch the 2:46 demo video — YouTube link TBD (upload pending; video file: `demo/tailbrief-demo.mp4`, 165.9 s, 1280×720) — the live dashboard, a real CLI digest run, liquidity migration, and a generated brief, narrated end to end.
+Watch the 2:46 demo video: [TailBrief demo on YouTube](https://www.youtube.com/watch?v=S-s00xk6YFM) — the live dashboard, a real CLI digest run, liquidity migration, and a generated brief, narrated end to end.
 
 ![Live dashboard — biggest movers ranked by mover score, with 24h sparklines](demo/dashboard.png)
 
