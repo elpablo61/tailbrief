@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+demo/*.mp4
+demo/parts/
+demo/audio/
+.DS_Store

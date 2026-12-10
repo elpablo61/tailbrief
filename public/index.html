@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TailBrief — Solana long-tail market digest</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div>
+    <h1>TailBrief</h1>
+    <p class="tagline">The Solana long-tail market digest — movers, fresh pools, liquidity migration, concentration.</p>
+  </div>
+  <div class="meta">
+    <div id="generatedAt">loading…</div>
+    <div id="mode" class="muted"></div>
+  </div>
+</header>
+
+<main>
+  <section id="kpis" class="kpis">
+    <div class="kpi"><span class="kpi-label">Volume 24h (trending)</span><span class="kpi-value" id="kpiVolume">—</span></div>
+    <div class="kpi"><span class="kpi-label">Liquidity (trending)</span><span class="kpi-value" id="kpiReserve">—</span></div>
+    <div class="kpi"><span class="kpi-label">Gainers / losers</span><span class="kpi-value" id="kpiBreadth">—</span></div>
+    <div class="kpi"><span class="kpi-label">Median 24h move</span><span class="kpi-value" id="kpiMedian">—</span></div>
+  </section>
+
+  <section id="movers">
+    <h2>Biggest movers <span class="hint">ranked by mover score = √|24h %| × log₁₀(1 + volume $)</span></h2>
+    <table id="moversTable">
+      <thead><tr><th>#</th><th>Token</th><th>Price</th><th>24h</th><th>Volume 24h</th><th>Liquidity</th><th>Venue</th><th>24h chart</th><th>Vol/h</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <section id="fresh">
+    <h2>Freshest pools <span class="hint">new pools with ≥ $5,000 reserve</span></h2>
+    <table id="freshTable">
+      <thead><tr><th>Pool</th><th>DEX</th><th>Created</th><th>Price</th><th>Liquidity</th><th>Volume 24h</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <section id="migration">
+    <h2>Liquidity migration <span class="hint">where the money is moving between venues</span></h2>
+    <div id="migrationBody" class="muted">loading…</div>
+    <h3>Volume already in fresh (&lt; 7d) pools</h3>
+    <div id="freshVolumeBody"></div>
+  </section>
+
+  <section id="concentration">
+    <h2>Holder concentration <span class="hint">Solana RPC · largest accounts vs on-chain supply</span></h2>
+    <table id="concTable">
+      <thead><tr><th>Token</th><th>Price</th><th>Top 10 share</th><th>HHI</th><th>Effective holders</th><th>Read</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <section id="dex">
+    <h2>Where the volume sits</h2>
+    <div id="dexBody"></div>
+  </section>
+
+  <section id="brief">
+    <h2>Latest brief</h2>
+    <div id="briefBody" class="muted">loading…</div>
+    <p><a id="briefLink" href="#">Read the full brief →</a> &nbsp;·&nbsp; <a id="digestLink" href="/api/digest">Download digest JSON</a></p>
+  </section>
+</main>
+
+<footer>
+  <p>TailBrief — analytics &amp; reporting on Solana, built for the Long Tail hackathon. Data by CoinGecko API. Solana reads via public mainnet-beta RPC. Not financial advice — this digest explains what happened; it never tells you to trade.</p>
+  <p><button id="refreshBtn">Refresh digest</button> <span id="refreshStatus" class="muted"></span></p>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "name": "tailbrief",
+  "version": "1.0.0",
+  "description": "TailBrief — the Solana long-tail market digest. Turns CoinGecko Onchain data into a live analytics dashboard and auto-generated, data-cited market briefs: biggest movers, freshest pools, liquidity migration and holder concentration.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "tsc",
+    "cli": "tsx src/cli.ts",
+    "dev": "tsx watch src/server.ts",
+    "start": "node dist/server.js",
+    "test": "tsx --test tests/*.test.ts",
+    "watch": "tsx src/cli.ts watch"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.98.0",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "concentrationTop": 6,
+  "digestIntervalMinutes": 60,
+  "freshWindowDays": 7,
+  "migrationMinShiftPp": 10,
+  "minReserveUsd": 10000,
+  "minVolume24hUsd": 5000,
+  "ohlcvHours": 24,
+  "topFreshPools": 10,
+  "topMovers": 10
+}
